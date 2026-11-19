@@ -8,7 +8,7 @@
 
 Click below to download the latest official Android application:
 
-👉 **[Download KIVORA APK (v1.0.0)](https://github.com/vipransemiconductor/KIVORA-CUSTOMER/releases/latest/download/KIVORA-Customer.apk)**
+👉 **[Download KIVORA APK (v1.0.1)](https://github.com/vipransemiconductor/KIVORA-CUSTOMER/releases/latest/download/KIVORA-Customer.apk)**
 
 ---
 
